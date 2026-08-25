@@ -1,0 +1,17 @@
+# Sensitive data (Never commit passwords, API keys, or tokens)
+
+
+# Dependencies (Can be re-downloaded, saves repository space)
+node_modules/
+vendor/
+.venv/
+env/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Build outputs and logs
+dist/
+build/
+*.log
